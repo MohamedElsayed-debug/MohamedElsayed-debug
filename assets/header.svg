@@ -1,0 +1,84 @@
+<svg width="720" height="170" viewBox="0 0 720 170" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0a0e14"/>
+    </linearGradient>
+    <linearGradient id="edgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="50%" stop-color="#7ee787"/>
+      <stop offset="100%" stop-color="#58a6ff"/>
+    </linearGradient>
+    <clipPath id="outerRound">
+      <rect x="0" y="0" width="720" height="170" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#outerRound)">
+    <rect x="0" y="0" width="720" height="170" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="720" height="170" fill="none" stroke="#30363d" stroke-width="1"/>
+
+    <!-- top bar -->
+    <rect x="0" y="0" width="720" height="34" fill="#161b22"/>
+    <circle cx="22" cy="17" r="6" fill="#ff5f56"/>
+    <circle cx="44" cy="17" r="6" fill="#ffbd2e"/>
+    <circle cx="66" cy="17" r="6" fill="#27c93f"/>
+    <text x="360" y="21" font-family="'SF Mono','Fira Code','Courier New',monospace" font-size="12" fill="#8b949e" text-anchor="middle">mohamed@github:~</text>
+
+    <!-- live indicator -->
+    <circle cx="686" cy="17" r="4" fill="#3fb950">
+      <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="676" y="21" font-family="'SF Mono','Fira Code','Courier New',monospace" font-size="11" fill="#8b949e" text-anchor="end">live</text>
+
+    <!-- prompt symbol -->
+    <text x="40" y="93" font-family="'SF Mono','Fira Code','Courier New',monospace" font-size="22" font-weight="bold" fill="#7ee787">&#10095;</text>
+
+    <!-- typed phrase 0 -->
+    <g clip-path="url(#clip0)">
+      <text x="70" y="93" font-family="'SF Mono','Fira Code','Courier New',monospace" font-size="22" fill="#c9d1d9">Mohamed Elsayed — Django Developer</text>
+    </g>
+    <clipPath id="clip0"><rect x="70" y="70" width="0" height="30">
+      <animate attributeName="width" dur="16s" repeatCount="indefinite" calcMode="linear"
+        keyTimes="0;0.075;0.175;0.2125;1"
+        values="0;485;485;0;0"/>
+    </rect></clipPath>
+
+    <!-- typed phrase 1 -->
+    <g clip-path="url(#clip1)">
+      <text x="70" y="93" font-family="'SF Mono','Fira Code','Courier New',monospace" font-size="22" fill="#c9d1d9">Django Websites · Python Tools</text>
+    </g>
+    <clipPath id="clip1"><rect x="70" y="70" width="0" height="30">
+      <animate attributeName="width" dur="16s" repeatCount="indefinite" calcMode="linear"
+        keyTimes="0;0.25;0.325;0.425;0.4625;1"
+        values="0;0;430;430;0;0"/>
+    </rect></clipPath>
+
+    <!-- typed phrase 2 -->
+    <g clip-path="url(#clip2)">
+      <text x="70" y="93" font-family="'SF Mono','Fira Code','Courier New',monospace" font-size="22" fill="#c9d1d9">n8n Automation · Workflow Content</text>
+    </g>
+    <clipPath id="clip2"><rect x="70" y="70" width="0" height="30">
+      <animate attributeName="width" dur="16s" repeatCount="indefinite" calcMode="linear"
+        keyTimes="0;0.5;0.575;0.675;0.7125;1"
+        values="0;0;471;471;0;0"/>
+    </rect></clipPath>
+
+    <!-- typed phrase 3 -->
+    <g clip-path="url(#clip3)">
+      <text x="70" y="93" font-family="'SF Mono','Fira Code','Courier New',monospace" font-size="22" fill="#c9d1d9">Docker · Linux · Shipping Tools</text>
+    </g>
+    <clipPath id="clip3"><rect x="70" y="70" width="0" height="30">
+      <animate attributeName="width" dur="16s" repeatCount="indefinite" calcMode="linear"
+        keyTimes="0;0.75;0.825;0.925;0.9625;1"
+        values="0;0;444;444;0;0"/>
+    </rect></clipPath>
+
+    <!-- static subtitle -->
+    <text x="40" y="128" font-family="'SF Mono','Fira Code','Courier New',monospace" font-size="14" fill="#8b949e">Python · Django · n8n · Docker · Linux</text>
+    <text x="680" y="128" font-family="'SF Mono','Fira Code','Courier New',monospace" font-size="12" fill="#484f58" text-anchor="end">cairo, eg</text>
+
+    <!-- bottom accent bar -->
+    <rect x="0" y="166" width="720" height="4" fill="url(#edgeGrad)"/>
+  </g>
+</svg>
