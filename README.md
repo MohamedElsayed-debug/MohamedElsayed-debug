@@ -36,18 +36,7 @@
 | **tooling** | `Python scripts & tools` `Jupyter` `Git` |
 | **infra** | `Docker` `Linux` |
 
-### `GET /projects`
 
-```
-┌─ MSEMAX ─────────────────────────────────────
-│  A high-performance FastAPI proxy with TLS impersonation, offering OpenAI-compliant endpoints.
-├─ mse_ai_api ─────────────────────────────────
-│  An asynchronous FastAPI proxy using Playwright to provide OpenAI-compatible endpoints.
-├─ mse_ai_g ───────────────────────────────────
-│  An automated FastAPI proxy providing Gemini-compliant endpoints for workflow integration.
-└─ MSE_VoiceBridge ────────────────────────────
-   A lightweight Python voice gateway facilitating real-time audio conversion and custom API routing.
-```
 Full details on each: see pinned repos below ↓
 
 ### `POST /contact`
